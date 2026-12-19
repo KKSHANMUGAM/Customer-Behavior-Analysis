@@ -11,7 +11,7 @@
 --                    and what membership tier do they hold?
 -- ---------------------------------------------------------------------
 SELECT 
-    c.Customer_ID
+    c.Customer_ID,
     c.City,
     c.Membership_Level,
     c.Income_Bracket,
